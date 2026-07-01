@@ -38,5 +38,5 @@ You will be building a standalone Task Manager. You must strictly follow the req
 
 ## How to Submit
 
-1. **PR Link:** [Insert your Pull Request link here]
-2. **Video Link:** [Insert your Google Drive or Loom video link here]
+1. **PR Link:** https://github.com/sujal-rana58/challenge-1.9/pull/1
+2. **Video Link:** https://drive.google.com/file/d/1keprUfbLpRDn0LIYB8-hXTmngbYai-XQ/view?usp=drivesdk
